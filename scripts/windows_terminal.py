@@ -32,6 +32,9 @@ for p in alvo:
     p["colorScheme"] = cacto["name"]
     p.setdefault("cursorShape", "bar")
     p.setdefault("padding", "14")
+    # transparência simples: o acrílico some quando a janela perde o foco
+    p.setdefault("opacity", 97)
+    p.setdefault("useAcrylic", False)
     p.setdefault("font", {"size": 14, "weight": "semi-bold", "cellHeight": "1.2"})
 
 with open(settings_path, "w", encoding="utf-8") as f:
