@@ -1,0 +1,30 @@
+{
+  "logo": {
+    "type": "data",
+    "source": "\n\n$1    ▄█▄\n$1 ▄  █$2·$1█\n$1 $2·$1▄▄$2·$1██ ▄\n$1    ██$2·$1▄$2·$1\n$1    █$2·$1█\n$3  ▐█████▌\n$3   ▀███▀",
+    "color": { "1": "49;38;2;79;191;139", "2": "38;2;0;0;0;48;2;79;191;139", "3": "49;38;2;201;138;94" },
+    "padding": { "right": 4 }
+  },
+  "display": {
+    "separator": "  ",
+    "color": { "keys": "38;2;79;191;139" },
+    "percent": { "type": ["num", "bar"] },
+    "bar": { "width": 14 }
+  },
+  "modules": [
+    { "type": "custom", "format": "╭──────── System" },
+    { "type": "os", "key": "│ OS    " },
+    { "type": "kernel", "key": "│ KERNEL" },
+    { "type": "shell", "key": "│ SHELL " },
+    { "type": "uptime", "key": "│ UPTIME" },
+    { "type": "custom", "format": "╰────────────────" },
+    { "type": "custom", "format": "╭────── Hardware" },
+    { "type": "cpu", "key": "│ CPU   " },
+    { "type": "memory", "key": "│ RAM   " },
+    { "type": "swap", "key": "│ SWAP  " },
+    { "type": "disk", "key": "│ DISK  ", "folders": "/" },
+    { "type": "custom", "format": "╰────────────────" },
+    "break",
+    { "type": "colors", "symbol": "circle" }
+  ]
+}

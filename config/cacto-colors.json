@@ -1,0 +1,23 @@
+{
+  "name": "Cacto",
+  "background": "#161C19",
+  "foreground": "#DDE5DA",
+  "cursorColor": "#4FBF8B",
+  "selectionBackground": "#2E4A3D",
+  "black": "#28312C",
+  "red": "#D9685F",
+  "green": "#6FBF8F",
+  "yellow": "#D8BE7A",
+  "blue": "#7FA3A0",
+  "purple": "#B59AAE",
+  "cyan": "#72C2B0",
+  "white": "#C3CCC0",
+  "brightBlack": "#64716A",
+  "brightRed": "#EC8175",
+  "brightGreen": "#8FD9A8",
+  "brightYellow": "#E8D291",
+  "brightBlue": "#9BBFBC",
+  "brightPurple": "#CDB1C5",
+  "brightCyan": "#95DCCB",
+  "brightWhite": "#F1F6EE"
+}

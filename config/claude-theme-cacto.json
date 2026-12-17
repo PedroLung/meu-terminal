@@ -1,0 +1,11 @@
+{
+  "name": "Cacto",
+  "base": "dark",
+  "overrides": {
+    "claude": "#4FBF8B",
+    "claudeShimmer": "#8FD9A8",
+    "permission": "#72C2B0",
+    "promptBorder": "#3E6B57",
+    "suggestion": "#95DCCB"
+  }
+}
